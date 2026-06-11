@@ -1,0 +1,115 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\st310-02\\Desktop\\zd4_panarin\\zd4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{653C8CF6-38FD-423B-B755-1624F62F43A3}|zd4\\zd4.csproj|C:\\Users\\st310-02\\Desktop\\zd4_panarin\\zd4\\zd4\\views\\creditpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{653C8CF6-38FD-423B-B755-1624F62F43A3}|zd4\\zd4.csproj|solutionrelative:zd4\\views\\creditpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{653C8CF6-38FD-423B-B755-1624F62F43A3}|zd4\\zd4.csproj|c:\\users\\st310-02\\desktop\\zd4_panarin\\zd4\\zd4\\views\\currencypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{653C8CF6-38FD-423B-B755-1624F62F43A3}|zd4\\zd4.csproj|solutionrelative:zd4\\views\\currencypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{653C8CF6-38FD-423B-B755-1624F62F43A3}|zd4\\zd4.csproj|C:\\Users\\st310-02\\Desktop\\zd4_panarin\\zd4\\zd4\\views\\creditpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{653C8CF6-38FD-423B-B755-1624F62F43A3}|zd4\\zd4.csproj|solutionrelative:zd4\\views\\creditpage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{653C8CF6-38FD-423B-B755-1624F62F43A3}|zd4\\zd4.csproj|C:\\Users\\st310-02\\Desktop\\zd4_panarin\\zd4\\zd4\\appshell.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{653C8CF6-38FD-423B-B755-1624F62F43A3}|zd4\\zd4.csproj|solutionrelative:zd4\\appshell.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{653C8CF6-38FD-423B-B755-1624F62F43A3}|zd4\\zd4.csproj|C:\\Users\\st310-02\\Desktop\\zd4_panarin\\zd4\\zd4\\views\\currencypage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}",
+      "RelativeMoniker": "D:0:0:{653C8CF6-38FD-423B-B755-1624F62F43A3}|zd4\\zd4.csproj|solutionrelative:zd4\\views\\currencypage.xaml||{2974C621-7033-421A-B08A-11D27B021D1B}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 1639,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CurrencyPage.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\zd4_panarin\\zd4\\zd4\\Views\\CurrencyPage.xaml",
+              "RelativeDocumentMoniker": "zd4\\Views\\CurrencyPage.xaml",
+              "ToolTip": "C:\\Users\\st310-02\\Desktop\\zd4_panarin\\zd4\\zd4\\Views\\CurrencyPage.xaml",
+              "RelativeToolTip": "zd4\\Views\\CurrencyPage.xaml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-11T06:51:42.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\zd4_panarin\\zd4\\zd4\\AppShell.xaml",
+              "RelativeDocumentMoniker": "zd4\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\st310-02\\Desktop\\zd4_panarin\\zd4\\zd4\\AppShell.xaml",
+              "RelativeToolTip": "zd4\\AppShell.xaml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-11T06:47:12.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CreditPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\zd4_panarin\\zd4\\zd4\\Views\\CreditPage.xaml.cs",
+              "RelativeDocumentMoniker": "zd4\\Views\\CreditPage.xaml.cs",
+              "ToolTip": "C:\\Users\\st310-02\\Desktop\\zd4_panarin\\zd4\\zd4\\Views\\CreditPage.xaml.cs",
+              "RelativeToolTip": "zd4\\Views\\CreditPage.xaml.cs",
+              "ViewState": "AQIAACEAAAAAAAAAAAA1wCcAAAA5AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T06:41:35.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreditPage.xaml",
+              "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\zd4_panarin\\zd4\\zd4\\Views\\CreditPage.xaml",
+              "RelativeDocumentMoniker": "zd4\\Views\\CreditPage.xaml",
+              "ToolTip": "C:\\Users\\st310-02\\Desktop\\zd4_panarin\\zd4\\zd4\\Views\\CreditPage.xaml",
+              "RelativeToolTip": "zd4\\Views\\CreditPage.xaml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAABKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-11T06:41:31.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CurrencyPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\st310-02\\Desktop\\zd4_panarin\\zd4\\zd4\\Views\\CurrencyPage.xaml.cs",
+              "RelativeDocumentMoniker": "zd4\\Views\\CurrencyPage.xaml.cs",
+              "ToolTip": "C:\\Users\\st310-02\\Desktop\\zd4_panarin\\zd4\\zd4\\Views\\CurrencyPage.xaml.cs",
+              "RelativeToolTip": "zd4\\Views\\CurrencyPage.xaml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB0AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T06:51:56.264Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 513,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
