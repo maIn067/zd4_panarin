@@ -3,15 +3,20 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="zd4.Views.CurrencyPage">
     <StackLayout Padding="20" Spacing="20">
-        <Label Text="Курсы ЦБ РФ" FontSize="Title" HorizontalOptions="Center"/>
-        <StackLayout>
+        <Label x:Name="WelcomeUserLabel" StyleClass="welcome-user" IsVisible="False"/>
+
+        <Label Text="Курс" FontSize="Title" HorizontalOptions="Center"/>
+
+            <StackLayout>
                 <Label Text="USD" FontAttributes="Bold" FontSize="Medium"/>
                 <Label x:Name="UsdRateLabel" Text="80.0000 ₽" FontSize="Large"/>
             </StackLayout>
+
         <StackLayout>
             <Label Text="EUR" FontAttributes="Bold" FontSize="Medium"/>
             <Label x:Name="EurRateLabel" Text="86.0000 ₽" FontSize="Large"/>
         </StackLayout>
+
         <Label Text="Выберите дату:" FontAttributes="Bold"/>
         <DatePicker x:Name="DatePickerControl" Format="D" DateSelected="OnDateSelected"/>
         <Label x:Name="SelectedDateLabel" Text="Текущая дата: " FontSize="Small"/>

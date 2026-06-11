@@ -8,17 +8,17 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-[assembly: global::Xamarin.Forms.Xaml.XamlResourceIdAttribute("zd4.AppShell.xaml", "AppShell.xaml", typeof(global::zd4.AppShell))]
+[assembly: global::Xamarin.Forms.Xaml.XamlResourceIdAttribute("zd4.Views.MainTabbedPage.xaml", "Views/MainTabbedPage.xaml", typeof(global::zd4.Views.MainTabbedPage))]
 
-namespace zd4 {
+namespace zd4.Views {
     
     
-    [global::Xamarin.Forms.Xaml.XamlFilePathAttribute("AppShell.xaml")]
-    public partial class AppShell : global::Xamarin.Forms.Shell {
+    [global::Xamarin.Forms.Xaml.XamlFilePathAttribute("Views\\MainTabbedPage.xaml")]
+    public partial class MainTabbedPage : global::Xamarin.Forms.TabbedPage {
         
         [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Xamarin.Forms.Build.Tasks.XamlG", "2.0.0.0")]
         private void InitializeComponent() {
-            global::Xamarin.Forms.Xaml.Extensions.LoadFromXaml(this, typeof(AppShell));
+            global::Xamarin.Forms.Xaml.Extensions.LoadFromXaml(this, typeof(MainTabbedPage));
         }
     }
 }

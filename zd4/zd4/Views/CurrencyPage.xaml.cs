@@ -18,10 +18,21 @@ namespace zd4.Views
             DatePickerControl.Date = DateTime.Today;
             UpdateDateLabel(DateTime.Today);
         }
+
+        public void SetUserLastName(string lastName)
+        {
+            if (!string.IsNullOrEmpty(lastName))
+            {
+                WelcomeUserLabel.Text = $"Добро пожаловать, {lastName}!";
+                WelcomeUserLabel.IsVisible = true;
+            }
+        }
+
         private void OnDateSelected(object sender, DateChangedEventArgs e)
         {
             UpdateDateLabel(e.NewDate);
         }
+
         private void UpdateDateLabel(DateTime date)
         {
             SelectedDateLabel.Text = $"Текущая дата: {date:dd/MM/yyyy}";

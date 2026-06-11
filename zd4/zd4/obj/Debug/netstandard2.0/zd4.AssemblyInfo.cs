@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("zd4")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ef61f0890907c4ef70c1111a9b0f54bc8b1b45e3")]
 [assembly: System.Reflection.AssemblyProductAttribute("zd4")]
 [assembly: System.Reflection.AssemblyTitleAttribute("zd4")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

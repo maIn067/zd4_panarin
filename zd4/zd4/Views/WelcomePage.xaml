@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="zd4.Views.WelcomePage"
+             Title="Вход">
+    <StackLayout VerticalOptions="Center" Padding="20">
+        <Label x:Name="welcomeLabel" Text="Welcome" StyleId="welcomeLabel"/>
+
+        <Label Text="Username" TextColor="White"/>
+        <Entry x:Name="LastNameEntry" Placeholder="Username"
+               BackgroundColor="LightGray"/>
+
+        <Label Text="Password" TextColor="White"/>
+        <Entry x:Name="PasswordEntry" Placeholder="Password" IsPassword="True"
+               BackgroundColor="LightGray"/>
+
+        <StackLayout Orientation="Horizontal">
+            <CheckBox x:Name="RememberCheckBox"/>
+            <Label Text="Remember me" TextColor="White" VerticalOptions="Center"/>
+        </StackLayout>
+
+        <Label x:Name="ForgotPasswordLabel" Text="I forgot!" TextColor="Red" HorizontalOptions="Center">
+            <Label.GestureRecognizers>
+                <TapGestureRecognizer Tapped="OnForgotPasswordTapped"/>
+            </Label.GestureRecognizers>
+        </Label>
+
+        <Button x:Name="SignInButton" Text="Sign in" StyleClass="signin-button"/>
+    </StackLayout>
+</ContentPage>
